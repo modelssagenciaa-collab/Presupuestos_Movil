@@ -1,0 +1,29 @@
+name: flutter_budget_app
+description: Aplicación para crear manuales, clientes, presupuestos y generar PDFs (scaffold basado en el prompt).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  sqflite: ^2.2.8
+  path_provider: ^2.0.15
+  path: ^1.8.3
+  uuid: ^3.0.7
+  intl: ^0.18.1
+  pdf: ^3.11.0
+  printing: ^5.9.0
+  flutter_colorpicker: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
